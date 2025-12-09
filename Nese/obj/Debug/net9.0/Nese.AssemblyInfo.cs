@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Nese")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+191c8908ec7ceabce4eeb5cc147c80016ea59be2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Nese")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Nese")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

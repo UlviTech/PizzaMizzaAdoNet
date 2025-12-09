@@ -67,5 +67,31 @@ namespace Nese.Data
             }
             return products;
         }
+
+        public Product GetById(int id)
+        {
+            using SqlConnection conn = new SqlConnection(DbConfig.ConnString);
+            conn.Open();
+
+            string query = "SELECT * FROM Products WHERE Id=@Id";
+            SqlCommand cmd = new SqlCommand(query, conn);
+            cmd.Parameters.AddWithValue("@Id", id);
+
+            SqlDataReader reader = cmd.ExecuteReader();
+
+            if (reader.Read())
+            {
+                return new Product
+                {
+                    Id = (int)reader["Id"],
+                    Name = reader["Name"].ToString(),
+                    Description = reader["Description"].ToString(),
+                    Price = Convert.ToDecimal(reader["Price"]),
+                    Image = reader["Image"].ToString(),
+                    CategoryId = (int)reader["CategoryId"],
+                };
+            }
+            return null!;
+        }
     }
 }

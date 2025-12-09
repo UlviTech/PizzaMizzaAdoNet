@@ -1579,11 +1579,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\User\\OneDrive\\Desktop\\Nese\\Nese.csproj",
+      "projectUniqueName": "C:\\Users\\User\\OneDrive\\Desktop\\PizzaMizzaAdoNet\\Nese\\Nese.csproj",
       "projectName": "Nese",
-      "projectPath": "C:\\Users\\User\\OneDrive\\Desktop\\Nese\\Nese.csproj",
+      "projectPath": "C:\\Users\\User\\OneDrive\\Desktop\\PizzaMizzaAdoNet\\Nese\\Nese.csproj",
       "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\User\\OneDrive\\Desktop\\Nese\\obj\\",
+      "outputPath": "C:\\Users\\User\\OneDrive\\Desktop\\PizzaMizzaAdoNet\\Nese\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
